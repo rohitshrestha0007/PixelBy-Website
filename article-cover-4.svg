@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img">
+<defs><radialGradient id="g" cx="0.30" cy="0.54" r=".75"><stop offset="0" stop-color="#7625E8" stop-opacity=".45"/><stop offset="1" stop-color="#09090D" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".04"/></pattern></defs>
+<rect width="1200" height="630" fill="#09090D"/><rect width="1200" height="630" fill="url(#g)"/><rect width="1200" height="630" fill="url(#grid)"/>
+<rect x="760" y="260" width="10" height="10" fill="#FFFFFF" opacity="0.4"/>
+<rect x="780" y="300" width="20" height="20" fill="#7625E8" opacity="0.25"/>
+<rect x="440" y="120" width="20" height="20" fill="#7625E8" opacity="0.25"/>
+<rect x="120" y="440" width="20" height="20" fill="#A66AFF" opacity="0.6"/>
+<rect x="480" y="560" width="10" height="10" fill="#A66AFF" opacity="0.6"/>
+<rect x="120" y="380" width="10" height="10" fill="#A66AFF" opacity="0.6"/>
+<rect x="580" y="320" width="20" height="20" fill="#7625E8" opacity="0.25"/>
+<rect x="20" y="480" width="20" height="20" fill="#7625E8" opacity="0.4"/>
+<rect x="640" y="460" width="10" height="10" fill="#FFFFFF" opacity="0.6"/>
+<rect x="1060" y="600" width="14" height="14" fill="#FFFFFF" opacity="0.4"/>
+<rect x="980" y="420" width="20" height="20" fill="#A66AFF" opacity="0.25"/>
+<rect x="1040" y="280" width="10" height="10" fill="#FFFFFF" opacity="0.25"/>
+<rect x="800" y="160" width="10" height="10" fill="#FFFFFF" opacity="0.25"/>
+<rect x="80" y="500" width="10" height="10" fill="#A66AFF" opacity="0.4"/>
+<rect x="180.0" y="75.6" width="840.0" height="315.0" rx="10" fill="#1D1B24" stroke="#A66AFF" stroke-opacity="0.35" stroke-width="2"/>
+<polygon points="570,193 570,273 642,233" fill="#FFFFFF"/>
+<circle cx="600" cy="233" r="75" fill="none" stroke="#A66AFF" stroke-width="4" opacity=".7"/>
+<rect x="180" y="441" width="132" height="50" rx="4" fill="#A66AFF" opacity=".85"/>
+<rect x="318" y="441" width="131" height="50" rx="4" fill="#3a3450" opacity=".85"/>
+<rect x="455" y="441" width="72" height="50" rx="4" fill="#7625E8" opacity=".85"/>
+<rect x="533" y="441" width="141" height="50" rx="4" fill="#3a3450" opacity=".85"/>
+<rect x="681" y="441" width="126" height="50" rx="4" fill="#3a3450" opacity=".85"/>
+<rect x="812" y="441" width="69" height="50" rx="4" fill="#3a3450" opacity=".85"/>
+<rect x="180" y="510" width="840" height="4" fill="#B8B8C2" opacity=".4"/><rect x="825" y="422" width="3" height="101" fill="#FFFFFF"/>
+<g font-family="monospace" font-size="20" fill="#B8B8C2" opacity=".85"><rect x="24" y="576" width="244" height="34" fill="#1D1B24" stroke="#A66AFF" stroke-opacity=".5"/><text x="38" y="599" letter-spacing="2">COVER PLACEHOLDER</text></g>
+</svg>

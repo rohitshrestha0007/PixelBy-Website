@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img">
+<defs><radialGradient id="g" cx="0.63" cy="0.46" r=".75"><stop offset="0" stop-color="#7625E8" stop-opacity=".45"/><stop offset="1" stop-color="#09090D" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".04"/></pattern></defs>
+<rect width="1200" height="630" fill="#09090D"/><rect width="1200" height="630" fill="url(#g)"/><rect width="1200" height="630" fill="url(#grid)"/>
+<rect x="520" y="240" width="10" height="10" fill="#FFFFFF" opacity="0.4"/>
+<rect x="60" y="540" width="14" height="14" fill="#A66AFF" opacity="0.25"/>
+<rect x="1140" y="400" width="10" height="10" fill="#7625E8" opacity="0.4"/>
+<rect x="800" y="240" width="14" height="14" fill="#A66AFF" opacity="0.4"/>
+<rect x="160" y="540" width="14" height="14" fill="#FFFFFF" opacity="0.6"/>
+<rect x="1060" y="40" width="20" height="20" fill="#7625E8" opacity="0.4"/>
+<rect x="560" y="600" width="14" height="14" fill="#A66AFF" opacity="0.25"/>
+<rect x="1180" y="220" width="20" height="20" fill="#7625E8" opacity="0.25"/>
+<rect x="480" y="320" width="10" height="10" fill="#7625E8" opacity="0.25"/>
+<rect x="1160" y="240" width="10" height="10" fill="#A66AFF" opacity="0.25"/>
+<rect x="1120" y="280" width="20" height="20" fill="#FFFFFF" opacity="0.25"/>
+<rect x="540" y="300" width="14" height="14" fill="#FFFFFF" opacity="0.4"/>
+<rect x="240" y="380" width="14" height="14" fill="#A66AFF" opacity="0.4"/>
+<rect x="980" y="300" width="14" height="14" fill="#7625E8" opacity="0.6"/>
+<rect x="460" y="231" width="36" height="36" fill="#7625E8"/>
+<rect x="499" y="231" width="36" height="36" fill="#A66AFF"/>
+<rect x="538" y="231" width="36" height="36" fill="#A66AFF"/>
+<rect x="460" y="270" width="36" height="36" fill="#A66AFF"/>
+<rect x="578" y="270" width="36" height="36" fill="#A66AFF"/>
+<rect x="460" y="309" width="36" height="36" fill="#A66AFF"/>
+<rect x="499" y="309" width="36" height="36" fill="#7625E8"/>
+<rect x="538" y="309" width="36" height="36" fill="#A66AFF"/>
+<rect x="460" y="349" width="36" height="36" fill="#7625E8"/>
+<rect x="460" y="388" width="36" height="36" fill="#A66AFF"/>
+<rect x="660" y="391" width="66" height="66" fill="#09090D" stroke="#A66AFF" stroke-opacity=".4"/>
+<rect x="738" y="391" width="66" height="66" fill="#1D1B24" stroke="#A66AFF" stroke-opacity=".4"/>
+<rect x="816" y="391" width="66" height="66" fill="#7625E8" stroke="#A66AFF" stroke-opacity=".4"/>
+<rect x="894" y="391" width="66" height="66" fill="#A66AFF" stroke="#A66AFF" stroke-opacity=".4"/>
+<rect x="972" y="391" width="66" height="66" fill="#B8B8C2" stroke="#A66AFF" stroke-opacity=".4"/>
+<rect x="1050" y="391" width="66" height="66" fill="#FFFFFF" stroke="#A66AFF" stroke-opacity=".4"/>
+<rect x="660.0" y="157.5" width="432.0" height="176.4" rx="8" fill="#1D1B24" stroke="#A66AFF" stroke-opacity="0.35" stroke-width="2"/>
+<rect x="696" y="189" width="144" height="12" fill="#FFFFFF" opacity=".8"/><rect x="696" y="227" width="240" height="8" fill="#B8B8C2" opacity=".5"/>
+<g font-family="monospace" font-size="20" fill="#B8B8C2" opacity=".85"><rect x="24" y="576" width="244" height="34" fill="#1D1B24" stroke="#A66AFF" stroke-opacity=".5"/><text x="38" y="599" letter-spacing="2">COVER PLACEHOLDER</text></g>
+</svg>
